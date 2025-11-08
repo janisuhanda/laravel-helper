@@ -4,7 +4,7 @@
 Buat file baru di dalam direktori app/Helpers atau bootstrap/helpers.php, tergantung preferensi struktur proyekmu.
 Contoh 1:
  `app/Helpers/CustomHelper.php`
-```
+```php
 <?php
 
 if (!function_exists('formatPhone')) {
@@ -19,7 +19,7 @@ if (!function_exists('formatPhone')) {
 
 Contoh 2:
 
-```
+```php
 <?php
 
 
@@ -97,7 +97,7 @@ if (!function_exists('maskPhone')) {
 📌 2. Daftarkan Helper di Composer
 Agar helper dikenali otomatis, tambahkan file helper ke dalam autoload di composer.json.
 Contoh:
-```
+```json
 "autoload": {
     "files": [
         "app/Helpers/CustomHelper.php"
@@ -107,14 +107,14 @@ Contoh:
 ```
 
 Setelah itu, jalankan:
-```
+```bash
 composer dump-autoload
 
 ```
 
 ✅ 3. Gunakan Helper di Mana Saja
 Setelah didaftarkan, kamu bisa langsung menggunakan fungsi helper seperti:
-```
+```php
 $formatted = formatPhone('08123456789');
 // Output: +628123456789
 
